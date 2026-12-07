@@ -1,0 +1,287 @@
+
+.fraud-page {
+  padding: 10px 0;
+}
+
+.fraud-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.fraud-heading h2 {
+  font-size: 23px;
+  margin-bottom: 7px;
+}
+
+.fraud-heading p,
+.form-title p,
+.feature-heading p {
+  color: #8490a3;
+  font-size: 13px;
+  margin-top: 6px;
+}
+
+.model-indicator {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: #e8efff;
+  color: #2563eb;
+  padding: 11px 15px;
+  border-radius: 9px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.fraud-form-card {
+  background: white;
+  border: 1px solid #e8edf5;
+  border-radius: 13px;
+  padding: 26px;
+}
+
+.form-title {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  margin-bottom: 25px;
+}
+
+.form-icon {
+  width: 43px;
+  height: 43px;
+  display: grid;
+  place-items: center;
+  color: #2563eb;
+  background: #e8efff;
+  border-radius: 10px;
+}
+
+.form-title h3,
+.feature-heading h3 {
+  font-size: 16px;
+}
+
+.basic-fields {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+.field-group {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.field-group label {
+  color: #475569;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.field-group input {
+  width: 100%;
+  min-width: 0;
+  padding: 12px;
+  border: 1px solid #dce3ed;
+  border-radius: 8px;
+  outline: none;
+  font-size: 13px;
+  color: #172033;
+  background: #ffffff;
+}
+
+.field-group input:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.10);
+}
+
+.feature-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  padding-top: 22px;
+  border-top: 1px solid #edf0f5;
+}
+
+.feature-heading span {
+  background: #e8efff;
+  color: #2563eb;
+  padding: 7px 11px;
+  border-radius: 7px;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.feature-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 17px;
+}
+
+.form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-top: 28px;
+}
+
+.sample-button,
+.predict-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  padding: 12px 18px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.sample-button {
+  background: white;
+  border: 1px solid #dce3ed;
+  color: #475569;
+}
+
+.predict-button {
+  background: #2563eb;
+  border: none;
+  color: white;
+}
+
+.predict-button:hover {
+  background: #1d4ed8;
+}
+
+.predict-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.demo-note {
+  color: #8490a3;
+  font-size: 11px;
+  margin-top: 18px;
+  line-height: 1.6;
+}
+
+.prediction-result {
+  margin-top: 22px;
+  background: white;
+  border: 1px solid #dce3ed;
+  border-radius: 13px;
+  padding: 25px;
+}
+
+.result-heading {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  color: #2563eb;
+  margin-bottom: 25px;
+}
+
+.result-heading h3 {
+  color: #172033;
+  font-size: 17px;
+}
+
+.result-heading p {
+  color: #8490a3;
+  font-size: 12px;
+  margin-top: 5px;
+}
+
+.result-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+}
+
+.result-grid > div {
+  background: #f3f6fc;
+  padding: 18px;
+  border-radius: 9px;
+}
+
+.result-grid span {
+  color: #8490a3;
+  font-size: 12px;
+}
+
+.result-grid h2 {
+  margin-top: 10px;
+  font-size: 19px;
+}
+
+.saved-message {
+  color: #15803d;
+  font-size: 12px;
+  margin-top: 20px;
+}
+
+.prediction-error {
+  background: #feecec;
+  color: #b91c1c;
+  padding: 18px;
+  margin-top: 20px;
+  border-radius: 9px;
+  overflow-wrap: anywhere;
+}
+
+.prediction-error p {
+  font-size: 12px;
+  margin-top: 7px;
+}
+
+@media (max-width: 850px) {
+  .feature-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .basic-fields,
+  .result-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .fraud-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .form-actions {
+    flex-direction: column;
+  }
+
+  .sample-button,
+  .predict-button {
+    width: 100%;
+  }
+}
+.ai-explanation {
+  margin-top: 20px;
+  padding: 24px;
+  background: #f0f5ff;
+  border-radius: 12px;
+  border: 1px solid #dbeafe;
+}
+
+.ai-explanation h3 {
+  margin-bottom: 12px;
+  color: #243b73;
+}
+
+.ai-explanation p {
+  line-height: 1.7;
+  color: #475569;
+}

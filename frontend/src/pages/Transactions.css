@@ -1,0 +1,187 @@
+
+.transactions-page {
+  padding: 10px 0;
+}
+
+.transactions-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.transactions-heading h2 {
+  font-size: 23px;
+  margin-bottom: 7px;
+}
+
+.transactions-heading p {
+  color: #8490a3;
+  font-size: 13px;
+}
+
+.refresh-button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 11px 17px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.transaction-summary {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  margin-bottom: 25px;
+}
+
+.transaction-summary > div {
+  background: white;
+  border: 1px solid #e8edf5;
+  border-radius: 12px;
+  padding: 22px;
+}
+
+.transaction-summary span {
+  color: #8490a3;
+  font-size: 13px;
+}
+
+.transaction-summary h2 {
+  font-size: 27px;
+  margin-top: 10px;
+}
+
+.fraud-text {
+  color: #dc2626;
+}
+
+.genuine-text {
+  color: #16a34a;
+}
+
+.transaction-table-card {
+  background: white;
+  border: 1px solid #e8edf5;
+  border-radius: 13px;
+  padding: 23px;
+}
+
+.table-toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 22px;
+}
+
+.table-toolbar h3 {
+  font-size: 16px;
+}
+
+.transaction-search {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  background: #f3f6fc;
+  padding: 10px 13px;
+  border-radius: 8px;
+  color: #64748b;
+}
+
+.transaction-search input {
+  border: none;
+  outline: none;
+  background: transparent;
+  width: 220px;
+}
+
+.table-scroll {
+  overflow-x: auto;
+}
+
+.transaction-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  white-space: nowrap;
+}
+
+.transaction-table th {
+  background: #f8fafc;
+  color: #64748b;
+  padding: 15px;
+  font-size: 12px;
+}
+
+.transaction-table td {
+  padding: 17px 15px;
+  border-bottom: 1px solid #edf0f5;
+  font-size: 13px;
+}
+
+.status-badge,
+.risk-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 10px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.genuine {
+  background: #dcfce7;
+  color: #15803d;
+}
+
+.fraud {
+  background: #fee2e2;
+  color: #dc2626;
+}
+
+.low {
+  background: #dcfce7;
+  color: #15803d;
+}
+
+.medium {
+  background: #fef3c7;
+  color: #b45309;
+}
+
+.high {
+  background: #fee2e2;
+  color: #dc2626;
+}
+
+.table-message {
+  padding: 35px;
+  text-align: center;
+  color: #64748b;
+}
+
+.table-message.error {
+  color: #dc2626;
+}
+
+@media (max-width: 700px) {
+  .transaction-summary {
+    grid-template-columns: 1fr;
+  }
+
+  .table-toolbar {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .transactions-heading {
+    align-items: flex-start;
+    gap: 15px;
+  }
+}
